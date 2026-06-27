@@ -14,13 +14,13 @@ export const SITE = {
     synaptigen: {
       name: 'Synaptigen',
       category: 'Cognitive Support',
-      url: 'https://www.synaptigen.com' + '#aff=LuciaCalmon',
+      url: 'https://synaptigen24.com/text.php#aff=LuciaCalmon',
     },
     amf: {
       name: 'Advanced Mitochondrial Formula',
       brand: 'Advanced Bionutritionals',
       category: 'Energy & Vitality',
-      url: 'https://www.advancedbionutritionals.com/advanced-mitochondrial-formula' + '#aff=LuciaCalmon',
+      url: 'https://www.advancedbionutritionals.com/DS24/Advanced-Mitochondrial/Too-Tired-To-Enjoy-It/HD.htm#aff=LuciaCalmon',
     },
   },
 
