@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../config/site.config';
+---
+
+<BaseLayout
+  title="Affiliate Disclosure"
+  description="Full affiliate disclosure for Purolia Health — how we earn commissions and how it affects our editorial independence."
+  noindex={false}
+>
+  <main style="max-width:720px;margin:0 auto;padding:3rem 1.5rem;">
+    <h1 style="font-family:var(--font-display);font-size:2.5rem;font-weight:500;margin-bottom:0.5rem;">Affiliate Disclosure</h1>
+    <p style="color:var(--color-muted);font-size:0.875rem;margin-bottom:2.5rem;">Last updated: {new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' })}</p>
+
+    <section style="margin-bottom:2rem;">
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">How we earn money</h2>
+      <p>Purolia Health participates in affiliate marketing programs. This means we may earn a commission when you click on certain links on this website and make a purchase — at no additional cost to you.</p>
+    </section>
+
+    <section style="margin-bottom:2rem;">
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">Products we promote</h2>
+      <p>We currently have affiliate relationships with the following products:</p>
+      <ul style="margin:1rem 0 1rem 1.5rem;line-height:2;">
+        <li><strong>Synaptigen</strong> — cognitive support supplement</li>
+        <li><strong>Advanced Mitochondrial Formula</strong> by Advanced Bionutritionals — energy and vitality supplement</li>
+      </ul>
+      <p>All affiliate links on this site include the identifier <code>#aff=LuciaCalmon</code>.</p>
+    </section>
+
+    <section style="margin-bottom:2rem;">
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">FTC compliance (USA & Canada)</h2>
+      <p>In accordance with the Federal Trade Commission's guidelines (<a href="https://www.ftc.gov/tips-advice/business-center/guidance/disclosures-101-social-media-influencers" rel="noopener noreferrer" target="_blank">16 CFR Part 255</a>), we disclose our affiliate relationships clearly and prominently on all pages that contain affiliate links.</p>
+    </section>
+
+    <section style="margin-bottom:2rem;">
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">ASA compliance (United Kingdom)</h2>
+      <p>In accordance with the UK Advertising Standards Authority (ASA) and Committee of Advertising Practice (CAP) guidelines, all affiliate content on this site is labelled with <strong>"AD:"</strong> or <strong>"Affiliate link:"</strong> where required. This applies to all content accessible to UK readers.</p>
+    </section>
+
+    <section style="margin-bottom:2rem;">
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">Our editorial independence</h2>
+      <p>Affiliate commissions do not influence our editorial content. We only recommend products we have independently assessed and believe offer genuine value to our readers. Our opinions are our own.</p>
+    </section>
+
+    <section>
+      <h2 style="font-family:var(--font-display);font-size:1.5rem;font-weight:500;margin-bottom:0.75rem;">Health disclaimers</h2>
+      <p style="background:#FFF8E7;border:1px solid #E8D8A0;border-radius:6px;padding:1rem;font-size:13px;color:#5A4A00;">
+        {SITE.fdaDisclaimer} Results may vary. Always consult a qualified healthcare provider before starting any supplement programme.
+      </p>
+    </section>
+  </main>
+</BaseLayout>
